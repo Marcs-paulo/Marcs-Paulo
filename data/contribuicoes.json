@@ -1,8 +1,8 @@
 {
  "usuario": "Marcs-paulo",
- "gerado_em": "2026-12-04T17:57:18Z",
- "total": 219,
- "dias_ativos": 50,
+ "gerado_em": "2026-12-05T17:58:03Z",
+ "total": 217,
+ "dias_ativos": 49,
  "sequencia_atual": 0,
  "maior_sequencia": 4,
  "melhor_dia": {
@@ -12,7 +12,7 @@
  "meses": [
   {
    "mes": "2025-12",
-   "total": 5
+   "total": 3
   },
   {
    "mes": "2026-01",
@@ -64,10 +64,6 @@
   }
  ],
  "dias": [
-  {
-   "data": "2025-12-05",
-   "total": 2
-  },
   {
    "data": "2025-12-06",
    "total": 0
@@ -1522,6 +1518,10 @@
   },
   {
    "data": "2026-12-04",
+   "total": 0
+  },
+  {
+   "data": "2026-12-05",
    "total": 0
   }
  ]
